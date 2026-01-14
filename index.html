@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<audio id="ding" src="cute.mp3" preload="auto"></audio>
+<div class="balloon" style="left:10%; animation-delay:0s;"></div>
+<div class="balloon" style="left:40%; animation-delay:2s;"></div>
+<div class="balloon" style="left:70%; animation-delay:4s;"></div>
+
+<body>
+    
+
+<!-- LOGIN -->
+<div id="login" class="login">
+  <img src="hello-kitty.png" class="kitty">
+  <h1>🎂 Happy Birthday NONA 🎂</h1>
+  <p>Enter the special date to open your gift 🎁</p>
+  <input type="password" id="pass" placeholder="خمني عشان تعدي">
+
+  <button onclick="unlock()">🎀 Unlock 🎀</button>
+  <span id="error"></span>
+</div>
+
+<!-- HOME -->
+<div id="home" class="hidden">
+
+<section class="hero">
+  <img src="hello-kitty.png" class="kitty">
+  <h1>Happy Birthday NONA🎉</h1>
+  <p>You are my favorite person 💖</p>
+</section>
+
+<section class="countdown-section reveal">
+  <h2>🎈 Countdown 🎈</h2>
+
+  <div class="countdown-frame">
+    <div class="countdown">
+      <div><span id="days">00</span>Days</div>
+      <div><span id="hours">00</span>Hours</div>
+      <div><span id="mins">00</span>Mins</div>
+      <div><span id="secs">00</span>Secs</div>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>📸 Photos</h2>
+  <div class="gallery">
+    <img src="1.jpeg">
+    <img src="2.jpeg">
+     <img src="3.jpeg">
+  </div>
+</section>
+
+<section>
+  <h2>🎬 Video</h2>
+  <video controls src="1.mp4"></video>
+</section>
+
+<section>
+  <h2>🎵 Music</h2>
+  <audio controls src="1..mpeg"></audio>
+</section>
+
+<section>
+  <h2>💌 Birthday Message</h2>
+  <p id="lockedText">🔒 This message will open on your birthday</p>
+  <div id="message" class="message hidden">
+    🎀بقيتي 18 رسمي🎀
+    Happy Birthday my love 🎂💖  
+    You are my sweetest miracle 🎀
+   🎀 مش هتكلم كتير عشان دي مشكله عندي بس كل سنه وانتي احلي وحده في الدنيا يا بنوتي🎀
+    
+  </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

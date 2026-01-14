@@ -1,0 +1,150 @@
+* {
+  font-family: 'Comic Sans MS';
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(#921752, #610531);
+  text-align: center;
+  color:  #ffffff;
+}
+
+/* LOGIN */
+.login {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn 1.5s;
+}
+
+.kitty {
+  width: 120px;
+  margin: auto;
+}
+
+input {
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  margin: 10px 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+button {
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  background: #ff5fa2;
+  color: white;
+  font-size: 20px;
+}
+
+/* HOME */
+.hidden {
+  display: none;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: space-around;
+}
+
+.countdown div {
+  background: #fff;
+  color: #ff5fa2;
+  padding: 15px;
+  border-radius: 20px;
+  animation: bounce 2s infinite;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+video, audio {
+  width: 90%;
+  border-radius: 20px;
+}
+
+.message {
+  background: white;
+  color: #ff5fa2;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes bounce {
+  0%,100% {transform: translateY(0);}
+  50% {transform: translateY(-5px);}
+}@keyframes fall {
+  to { transform: translateY(100vh) rotate(360deg); }
+}
+
+.balloon {
+  position: fixed;
+  bottom: -100px;
+  width: 40px;
+  height: 55px;
+  background: pink;
+  border-radius: 50%;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 2px;
+  height: 15px;
+  background: #fff;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-120vh); }
+}
+.kitty {
+  animation: kittyBounce 2s infinite;
+}
+
+@keyframes kittyBounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.countdown-frame {
+  background: #d40bba;
+  border-radius: 30px;
+  padding: 25px 15px;
+  box-shadow: 0 10px 25px rgba(167, 13, 90, 0.25);
+  max-width: 350px;
+  margin: 0 auto;
+}
+@media (max-width: 360px) {
+  .countdown div {
+    width: 60px;
+    font-size: 12px;
+  }
+}
