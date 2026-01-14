@@ -135,7 +135,7 @@ video, audio {
   50% { transform: translateY(-10px); }
 }
 .countdown-frame {
-  background: #d40bba;
+  background: #1d1a1c;
   border-radius: 30px;
   padding: 25px 15px;
   box-shadow: 0 10px 25px rgba(167, 13, 90, 0.25);
@@ -147,4 +147,23 @@ video, audio {
     width: 60px;
     font-size: 12px;
   }
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* 👈 نفس الطول والعرض */
+  object-fit: cover;    /* 👈 يقص الزيادة بدون تشويه */
+  border-radius: 20px;
+}
+.gallery img {
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
 }
